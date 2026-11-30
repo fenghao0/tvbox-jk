@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-30T16:55:30.221749+08:00",
-  "generated_at_text": "2026-11-30 16:55:30",
+  "generated_at": "2026-11-30T16:58:33.720983+08:00",
+  "generated_at_text": "2026-11-30 16:58:33",
   "upstream_updated": "2026-11-30 01:30 UTC",
   "total": 123,
-  "ok": 64,
-  "failed": 59,
-  "ok_rate": 0.5203,
+  "ok": 59,
+  "failed": 64,
+  "ok_rate": 0.4797,
   "sites": [
     {
       "name": "暴风资源",
@@ -13,14 +13,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 1718,
+      "ms": 1937,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "红牛资源·hongniuzy2",
@@ -28,14 +28,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 2140,
+      "ms": 1828,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "量子资源",
@@ -43,29 +43,29 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 2922,
+      "ms": 1844,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "百度资源",
       "api": "https://api.apibdzy.com/api.php/provide/vod",
       "group": "采集源",
-      "status": "JSON",
-      "ok": true,
-      "ms": 3577,
-      "error": "",
-      "runs": 4,
+      "status": "CONNECTION_ERROR",
+      "ok": false,
+      "ms": 11547,
+      "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
+      "runs": 5,
       "ok_runs": 3,
-      "ok_rate": 0.75,
-      "fail_streak": 0,
+      "ok_rate": 0.6,
+      "fail_streak": 1,
       "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "iKun资源",
@@ -73,14 +73,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 2155,
+      "ms": 2156,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "樱花资源",
@@ -88,14 +88,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 2593,
+      "ms": 2234,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "电影天堂",
@@ -103,29 +103,29 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 2187,
+      "ms": 1984,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "非凡资源·cj",
       "api": "https://cj.ffzyapi.com/api.php/provide/vod",
       "group": "采集源",
-      "status": "JSON",
-      "ok": true,
-      "ms": 2608,
-      "error": "",
-      "runs": 4,
+      "status": "CONNECTION_ERROR",
+      "ok": false,
+      "ms": 11625,
+      "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
+      "runs": 5,
       "ok_runs": 4,
-      "ok_rate": 1.0,
-      "fail_streak": 0,
+      "ok_rate": 0.8,
+      "fail_streak": 1,
       "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "飘零资源",
@@ -133,14 +133,14 @@
       "group": "采集源",
       "status": "HTTP_403",
       "ok": false,
-      "ms": 937,
+      "ms": 1686,
       "error": "HTTP 403",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "魔都资源",
@@ -148,14 +148,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 1562,
+      "ms": 905,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "最大点播",
@@ -163,14 +163,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 3141,
+      "ms": 952,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "360资源",
@@ -178,14 +178,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 1734,
+      "ms": 1219,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "光速资源",
@@ -193,14 +193,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 937,
+      "ms": 843,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "卧龙资源·wolongzyw",
@@ -208,14 +208,14 @@
       "group": "采集源",
       "status": "HTML",
       "ok": false,
-      "ms": 2532,
+      "ms": 2765,
       "error": "",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "旺旺短剧",
@@ -223,14 +223,14 @@
       "group": "采集源",
       "status": "HTML",
       "ok": false,
-      "ms": 3984,
+      "ms": 4390,
       "error": "",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "极速资源",
@@ -238,14 +238,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 936,
+      "ms": 1359,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "茅台资源",
@@ -253,14 +253,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 2469,
+      "ms": 2000,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "虎牙资源",
@@ -268,14 +268,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 1062,
+      "ms": 702,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "豪华资源",
@@ -283,14 +283,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 1734,
+      "ms": 829,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "速博资源",
@@ -298,14 +298,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 3938,
+      "ms": 3437,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "魔都动漫",
@@ -313,14 +313,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 3530,
+      "ms": 1234,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "丫丫资源",
@@ -328,14 +328,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 1077,
+      "ms": 3327,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "无尽资源·api",
@@ -343,14 +343,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 702,
+      "ms": 797,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "无尽资源·api",
@@ -358,14 +358,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 1015,
+      "ms": 812,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "最大资源",
@@ -373,14 +373,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 1015,
+      "ms": 1109,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "索尼资源",
@@ -388,14 +388,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 1547,
+      "ms": 717,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "闪电资源",
@@ -403,14 +403,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 1531,
+      "ms": 937,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "U酷资源",
@@ -418,14 +418,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 2875,
+      "ms": 2032,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "U酷资源88",
@@ -433,14 +433,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 1000,
+      "ms": 1015,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "卧龙点播",
@@ -448,14 +448,14 @@
       "group": "采集源",
       "status": "HTML",
       "ok": false,
-      "ms": 2265,
+      "ms": 2031,
       "error": "",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "如意资源",
@@ -463,14 +463,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 1467,
+      "ms": 2094,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "爱奇艺",
@@ -478,14 +478,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 10547,
+      "ms": 10795,
       "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "猫眼资源",
@@ -493,14 +493,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 2500,
+      "ms": 922,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "金鹰点播",
@@ -508,14 +508,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 1375,
+      "ms": 1156,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "金鹰资源",
@@ -523,14 +523,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 734,
+      "ms": 1625,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "非凡资源·api",
@@ -538,14 +538,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 10702,
+      "ms": 10577,
       "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "魔爪资源",
@@ -553,14 +553,14 @@
       "group": "采集源",
       "status": "HTML",
       "ok": false,
-      "ms": 2219,
+      "ms": 2890,
       "error": "",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "AV-155资源",
@@ -568,29 +568,29 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 3437,
+      "ms": 1718,
       "error": "",
-      "runs": 4,
-      "ok_runs": 1,
-      "ok_rate": 0.25,
+      "runs": 5,
+      "ok_runs": 2,
+      "ok_rate": 0.4,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "AV-91麻豆",
       "api": "https://91md.me/api.php/provide/vod",
       "group": "采集源",
-      "status": "JSON",
-      "ok": true,
-      "ms": 1500,
-      "error": "",
-      "runs": 4,
+      "status": "CONNECTION_ERROR",
+      "ok": false,
+      "ms": 1280,
+      "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
+      "runs": 5,
       "ok_runs": 3,
-      "ok_rate": 0.75,
-      "fail_streak": 0,
+      "ok_rate": 0.6,
+      "fail_streak": 1,
       "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "AV-AIvin",
@@ -598,14 +598,14 @@
       "group": "采集源",
       "status": "HTTP_502",
       "ok": false,
-      "ms": 2155,
+      "ms": 2358,
       "error": "HTTP 502",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "AV-JKUN资源",
@@ -613,14 +613,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 10702,
+      "ms": 10563,
       "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "AV-乐播资源",
@@ -628,29 +628,29 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 10670,
+      "ms": 10547,
       "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "AV-奥斯卡资源",
       "api": "https://aosikazy.com/api.php/provide/vod",
       "group": "采集源",
-      "status": "JSON",
-      "ok": true,
-      "ms": 2312,
-      "error": "",
-      "runs": 4,
+      "status": "CONNECTION_ERROR",
+      "ok": false,
+      "ms": 10531,
+      "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
+      "runs": 5,
       "ok_runs": 4,
-      "ok_rate": 1.0,
-      "fail_streak": 0,
+      "ok_rate": 0.8,
+      "fail_streak": 1,
       "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "AV-奶香香",
@@ -658,14 +658,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 2015,
+      "ms": 1203,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "AV-玉兔资源",
@@ -673,14 +673,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 10641,
+      "ms": 10656,
       "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "AV-番号资源",
@@ -688,14 +688,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 858,
+      "ms": 891,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "AV-精品资源",
@@ -703,14 +703,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 10594,
+      "ms": 10811,
       "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "AV-老色逼资源",
@@ -718,14 +718,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 3484,
+      "ms": 1452,
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "AV-辣椒资源",
@@ -733,14 +733,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 1937,
+      "ms": 2390,
       "error": "",
-      "runs": 4,
-      "ok_runs": 2,
-      "ok_rate": 0.5,
+      "runs": 5,
+      "ok_runs": 3,
+      "ok_rate": 0.6,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "AV-鲨鱼资源",
@@ -748,14 +748,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 1562,
+      "ms": 2578,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "CK资源",
@@ -763,14 +763,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 1344,
+      "ms": 2157,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "细胞采集黄色",
@@ -778,14 +778,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 1827,
+      "ms": 2406,
       "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "旺旺资源",
@@ -793,14 +793,14 @@
       "group": "采集源",
       "status": "HTML",
       "ok": false,
-      "ms": 2609,
+      "ms": 2358,
       "error": "",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "红牛资源·hongniuzy3",
@@ -808,14 +808,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 1734,
+      "ms": 1092,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "豆瓣资源·caiji",
@@ -823,14 +823,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 2063,
+      "ms": 1827,
       "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "豆瓣资源·dbzy",
@@ -838,14 +838,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 1452,
+      "ms": 1562,
       "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "AV-souav资源",
@@ -853,14 +853,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 1952,
+      "ms": 1469,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "AV-森林资源",
@@ -868,14 +868,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 2750,
+      "ms": 1312,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "AV-百万资源",
@@ -883,14 +883,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 2671,
+      "ms": 1936,
       "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "AV-色嗨国",
@@ -898,14 +898,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 1811,
+      "ms": 1672,
       "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "牛牛点播",
@@ -913,14 +913,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 1984,
+      "ms": 1218,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "索尼-闪电资源",
@@ -928,29 +928,29 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 907,
+      "ms": 1187,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "黄色资源啊啊",
       "api": "https://hsckzy888.com/api.php/provide/vod",
       "group": "采集源",
-      "status": "JSON",
-      "ok": true,
-      "ms": 2781,
-      "error": "",
-      "runs": 4,
+      "status": "CONNECTION_ERROR",
+      "ok": false,
+      "ms": 10687,
+      "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
+      "runs": 5,
       "ok_runs": 4,
-      "ok_rate": 1.0,
-      "fail_streak": 0,
+      "ok_rate": 0.8,
+      "fail_streak": 1,
       "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "caiji.dbzy5.com",
@@ -958,14 +958,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 1797,
+      "ms": 1577,
       "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "zy.jinchancaiji.com",
@@ -973,14 +973,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 1796,
+      "ms": 1640,
       "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "七七影视",
@@ -988,14 +988,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 3047,
+      "ms": 1640,
       "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "华为吧资源",
@@ -1003,14 +1003,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 11655,
+      "ms": 11579,
       "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "卧龙资源·collect",
@@ -1018,14 +1018,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 1905,
+      "ms": 2030,
       "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "天涯影视",
@@ -1033,14 +1033,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 1187,
+      "ms": 1327,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "天涯资源",
@@ -1048,14 +1048,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 1530,
+      "ms": 1219,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "小猫咪资源",
@@ -1063,14 +1063,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 1577,
+      "ms": 2266,
       "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "快播资源网站",
@@ -1078,14 +1078,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 1562,
+      "ms": 1781,
       "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "蜂巢片库",
@@ -1093,14 +1093,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 1469,
+      "ms": 1625,
       "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "金马资源网",
@@ -1108,14 +1108,14 @@
       "group": "采集源",
       "status": "TIMEOUT",
       "ok": false,
-      "ms": 20765,
+      "ms": 20812,
       "error": "_ssl.c:993: The handshake operation timed out",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "黑木耳",
@@ -1123,14 +1123,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 10547,
+      "ms": 10625,
       "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "黑木耳点播",
@@ -1138,14 +1138,14 @@
       "group": "采集源",
       "status": "HTML",
       "ok": false,
-      "ms": 765,
+      "ms": 750,
       "error": "",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "api.ddapi.cc",
@@ -1153,14 +1153,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 1750,
+      "ms": 1311,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "apidanaizi.com",
@@ -1168,14 +1168,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 1405,
+      "ms": 2000,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "wujinapi无尽",
@@ -1183,14 +1183,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 922,
+      "ms": 952,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "xingba222.com",
@@ -1198,14 +1198,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 3547,
+      "ms": 875,
       "error": "",
-      "runs": 4,
-      "ok_runs": 1,
-      "ok_rate": 0.25,
+      "runs": 5,
+      "ok_runs": 2,
+      "ok_rate": 0.4,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "大地资源网络",
@@ -1213,14 +1213,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 1858,
+      "ms": 1594,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "性吧资源",
@@ -1228,14 +1228,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 10609,
+      "ms": 10655,
       "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 3,
-      "ok_rate": 0.75,
-      "fail_streak": 1,
+      "ok_rate": 0.6,
+      "fail_streak": 2,
       "last_ok": "2026-11-30T16:52:46.587869+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "无尽资源·api",
@@ -1243,14 +1243,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 984,
+      "ms": 1702,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "360zyzz.com",
@@ -1258,14 +1258,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 2391,
+      "ms": 2515,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "a.uezy.pw",
@@ -1273,14 +1273,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 10766,
+      "ms": 10655,
       "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "api.1080zyku.com",
@@ -1288,14 +1288,14 @@
       "group": "采集源",
       "status": "XML",
       "ok": true,
-      "ms": 2202,
+      "ms": 1313,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "cj.lzcaiji.com",
@@ -1303,14 +1303,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 1875,
+      "ms": 1640,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "fqzy4.me",
@@ -1318,14 +1318,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 1875,
+      "ms": 1688,
       "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "subocj.com",
@@ -1333,14 +1333,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 2609,
+      "ms": 11092,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "to.to-long.com",
@@ -1348,14 +1348,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 1469,
+      "ms": 1686,
       "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "vs.okcdn100.top",
@@ -1363,14 +1363,14 @@
       "group": "采集源",
       "status": "HTTP_404",
       "ok": false,
-      "ms": 1125,
+      "ms": 1030,
       "error": "HTTP 404",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "www.fantuan.tv",
@@ -1378,14 +1378,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 1608,
+      "ms": 1454,
       "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "www.heimuer.tv",
@@ -1393,14 +1393,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 2234,
+      "ms": 1937,
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "www.yyzywcj.com",
@@ -1408,14 +1408,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 3015,
+      "ms": 2140,
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "zy.sh0o.cn",
@@ -1423,14 +1423,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 594,
+      "ms": 625,
       "error": "[WinError 10053] 你的主机中的软件中止了一个已建立的连接。",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "三九影視",
@@ -1438,14 +1438,14 @@
       "group": "采集源",
       "status": "HTTP_523",
       "ok": false,
-      "ms": 5484,
+      "ms": 4609,
       "error": "HTTP 523",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "四九资源",
@@ -1453,14 +1453,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 2062,
+      "ms": 1905,
       "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "奇虎资源",
@@ -1468,14 +1468,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 1687,
+      "ms": 2328,
       "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "快云资源",
@@ -1483,14 +1483,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 3344,
+      "ms": 2140,
       "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "快车资源",
@@ -1498,14 +1498,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 2265,
+      "ms": 2109,
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "每天资源",
@@ -1513,14 +1513,14 @@
       "group": "采集源",
       "status": "HTTP_404",
       "ok": false,
-      "ms": 77,
+      "ms": 94,
       "error": "HTTP 404",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "海外看",
@@ -1528,14 +1528,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 2172,
+      "ms": 2219,
       "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "熊掌资源",
@@ -1543,44 +1543,44 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 2092,
+      "ms": 1890,
       "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "种子短剧",
       "api": "https://zzdj.cc/api.php/provide/vod",
       "group": "采集源",
-      "status": "HTML",
+      "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 7467,
-      "error": "",
-      "runs": 4,
+      "ms": 10562,
+      "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "飘花影院",
       "api": "http://www.ahjiuman.com/api.php/provide/vod",
       "group": "采集源",
-      "status": "HTTP_502",
+      "status": "HTML",
       "ok": false,
-      "ms": 15641,
-      "error": "HTTP 502",
-      "runs": 4,
+      "ms": 7157,
+      "error": "",
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "飞速资源",
@@ -1588,14 +1588,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 1750,
+      "ms": 2562,
       "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "91av.cyou",
@@ -1603,14 +1603,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 15000,
+      "ms": 11875,
       "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "91jpzyw.com",
@@ -1618,14 +1618,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 10655,
+      "ms": 10750,
       "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "api.douapi.cc",
@@ -1633,14 +1633,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 1187,
+      "ms": 2045,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "api.souavzyw.net",
@@ -1648,14 +1648,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 10765,
+      "ms": 10625,
       "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 2,
-      "ok_rate": 0.5,
-      "fail_streak": 2,
+      "ok_rate": 0.4,
+      "fail_streak": 3,
       "last_ok": "2026-11-30T16:50:24.876208+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "beiyong.slapibf.com",
@@ -1663,14 +1663,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 3015,
+      "ms": 875,
       "error": "",
-      "runs": 4,
-      "ok_runs": 1,
-      "ok_rate": 0.25,
+      "runs": 5,
+      "ok_runs": 2,
+      "ok_rate": 0.4,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "bhziyuan.com",
@@ -1678,14 +1678,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 2265,
+      "ms": 1250,
       "error": "",
-      "runs": 4,
-      "ok_runs": 1,
-      "ok_rate": 0.25,
+      "runs": 5,
+      "ok_runs": 2,
+      "ok_rate": 0.4,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "caiji.kuaichezy.org",
@@ -1693,14 +1693,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 890,
+      "ms": 1062,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "hsckzy.xyz",
@@ -1708,14 +1708,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 1969,
+      "ms": 2891,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "lovedan.net",
@@ -1723,14 +1723,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 1687,
+      "ms": 2406,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "siwazyw.tv",
@@ -1738,14 +1738,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 2062,
+      "ms": 1765,
       "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "thzy1.me",
@@ -1753,14 +1753,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 2359,
+      "ms": 2437,
       "error": "",
-      "runs": 4,
-      "ok_runs": 2,
-      "ok_rate": 0.5,
+      "runs": 5,
+      "ok_runs": 3,
+      "ok_rate": 0.6,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "vnzyz.com",
@@ -1768,14 +1768,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 10719,
+      "ms": 10765,
       "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "www.avre06.com",
@@ -1783,14 +1783,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 2000,
+      "ms": 2577,
       "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "www.heiliaozyapi.com",
@@ -1798,14 +1798,14 @@
       "group": "采集源",
       "status": "JSON",
       "ok": true,
-      "ms": 1015,
+      "ms": 1891,
       "error": "",
-      "runs": 4,
-      "ok_runs": 4,
+      "runs": 5,
+      "ok_runs": 5,
       "ok_rate": 1.0,
       "fail_streak": 0,
-      "last_ok": "2026-11-30T16:55:30.221749+08:00",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_ok": "2026-11-30T16:58:33.720983+08:00",
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "www.xiangjiaozyw.com",
@@ -1813,14 +1813,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 3125,
+      "ms": 1625,
       "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "xxavs.com",
@@ -1828,14 +1828,14 @@
       "group": "采集源",
       "status": "UNKNOWN",
       "ok": false,
-      "ms": 1717,
+      "ms": 1483,
       "error": "",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     },
     {
       "name": "xzybb2.com",
@@ -1843,14 +1843,14 @@
       "group": "采集源",
       "status": "CONNECTION_ERROR",
       "ok": false,
-      "ms": 1813,
+      "ms": 1532,
       "error": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)",
-      "runs": 4,
+      "runs": 5,
       "ok_runs": 0,
       "ok_rate": 0.0,
-      "fail_streak": 4,
+      "fail_streak": 5,
       "last_ok": "",
-      "last_checked": "2026-11-30T16:55:30.221749+08:00"
+      "last_checked": "2026-11-30T16:58:33.720983+08:00"
     }
   ]
 }
