@@ -202,6 +202,17 @@
       "group": "采集源"
     },
     {
+      "key": "c022",
+      "name": "丫丫资源",
+      "type": 1,
+      "api": "https://cj.yayazy.net/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "",
+      "group": "采集源"
+    },
+    {
       "key": "c023",
       "name": "无尽资源·api",
       "type": 1,
@@ -283,6 +294,17 @@
       "name": "如意资源",
       "type": 1,
       "api": "https://cj.rycjapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "",
+      "group": "采集源"
+    },
+    {
+      "key": "c032",
+      "name": "爱奇艺",
+      "type": 1,
+      "api": "https://iqiyizyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -378,10 +400,32 @@
       "group": "采集源"
     },
     {
+      "key": "c043",
+      "name": "AV-奥斯卡资源",
+      "type": 1,
+      "api": "https://aosikazy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "",
+      "group": "采集源"
+    },
+    {
       "key": "c044",
       "name": "AV-奶香香",
       "type": 1,
       "api": "https://Naixxzy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "",
+      "group": "采集源"
+    },
+    {
+      "key": "c045",
+      "name": "AV-玉兔资源",
+      "type": 1,
+      "api": "https://apiyutu.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -466,6 +510,17 @@
       "group": "采集源"
     },
     {
+      "key": "c057",
+      "name": "AV-souav资源",
+      "type": 1,
+      "api": "https://api.souavzy.vip/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "",
+      "group": "采集源"
+    },
+    {
       "key": "c058",
       "name": "AV-森林资源",
       "type": 1,
@@ -492,6 +547,17 @@
       "name": "索尼-闪电资源",
       "type": 1,
       "api": "https://xsd.sdzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "",
+      "group": "采集源"
+    },
+    {
+      "key": "c063",
+      "name": "黄色资源啊啊",
+      "type": 1,
+      "api": "https://hsckzy888.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -547,6 +613,17 @@
       "name": "wujinapi无尽",
       "type": 1,
       "api": "https://api.wujinapi.cc/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "",
+      "group": "采集源"
+    },
+    {
+      "key": "c080",
+      "name": "xingba222.com",
+      "type": 1,
+      "api": "https://xingba222.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -653,6 +730,17 @@
       "group": "采集源"
     },
     {
+      "key": "c112",
+      "name": "bhziyuan.com",
+      "type": 1,
+      "api": "https://bhziyuan.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "",
+      "group": "采集源"
+    },
+    {
       "key": "c113",
       "name": "caiji.kuaichezy.org",
       "type": 1,
@@ -679,6 +767,28 @@
       "name": "lovedan.net",
       "type": 1,
       "api": "https://lovedan.net/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "",
+      "group": "采集源"
+    },
+    {
+      "key": "c117",
+      "name": "thzy1.me",
+      "type": 1,
+      "api": "https://thzy1.me/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "",
+      "group": "采集源"
+    },
+    {
+      "key": "c118",
+      "name": "vnzyz.com",
+      "type": 1,
+      "api": "https://vnzyz.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
