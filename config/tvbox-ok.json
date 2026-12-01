@@ -16,7 +16,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c003",
+      "key": "c002",
       "name": "xingba222.com",
       "type": 1,
       "api": "https://xingba222.com/api.php/provide/vod",
@@ -28,79 +28,19 @@
       "_source": "fenghao0/tvbox"
     },
     {
+      "key": "c003",
+      "name": "lovedan.net",
+      "type": 1,
+      "api": "https://lovedan.net/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "",
+      "group": "采集源",
+      "_source": "fenghao0/tvbox"
+    },
+    {
       "key": "c004",
-      "name": "shayuapi鲨鱼资源",
-      "type": 1,
-      "api": "https://shayuapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "",
-      "group": "采集源",
-      "_source": "xiongjian83/TvBox"
-    },
-    {
-      "key": "c005",
-      "name": "madouse麻豆視頻",
-      "type": 1,
-      "api": "http://madouse.la/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "",
-      "group": "采集源",
-      "_source": "xiongjian83/TvBox"
-    },
-    {
-      "key": "c007",
-      "name": "fhapi9番号资源",
-      "type": 1,
-      "api": "http://fhapi9.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "",
-      "group": "采集源",
-      "_source": "xiongjian83/TvBox"
-    },
-    {
-      "key": "c008",
-      "name": "fhapi9番号资源",
-      "type": 1,
-      "api": "http://fhapi9.com/api.php/provide/vod/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "",
-      "group": "采集源",
-      "_source": "xiongjian83/TvBox"
-    },
-    {
-      "key": "c009",
-      "name": "★91麻豆②(直连)",
-      "type": 1,
-      "api": "http://bt4.cc/api.php/provide/vod/from/mdm3u8/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "",
-      "group": "采集源",
-      "_source": "qist/tvbox"
-    },
-    {
-      "key": "c010",
-      "name": "🦄黄色仓库(旧)｜🔞",
-      "type": 1,
-      "api": "https://hsckzy.vip/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "",
-      "group": "采集源",
-      "_source": "cluntop/tvbox"
-    },
-    {
-      "key": "c011",
       "name": "AV-souav资源",
       "type": 1,
       "api": "https://api.souavzy.vip/api.php/provide/vod",
@@ -112,7 +52,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c012",
+      "key": "c005",
       "name": "hsckzy.xyz",
       "type": 1,
       "api": "https://hsckzy.xyz/api.php/provide/vod",
@@ -124,31 +64,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c013",
-      "name": "apilj辣椒资源",
-      "type": 1,
-      "api": "https://apilj.com/api.php/provide/vod/at/json/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "",
-      "group": "采集源",
-      "_source": "xiongjian83/TvBox"
-    },
-    {
-      "key": "c014",
-      "name": "lovedan艾旦",
-      "type": 1,
-      "api": "https://lovedan.net/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "",
-      "group": "采集源",
-      "_source": "xiongjian83/TvBox"
-    },
-    {
-      "key": "c016",
+      "key": "c006",
       "name": "💕jkun(直连)",
       "type": 1,
       "api": "https://jkunzyapi.com/api.php/provide/vod/?ac=list",
@@ -160,7 +76,7 @@
       "_source": "qist/tvbox"
     },
     {
-      "key": "c017",
+      "key": "c007",
       "name": "vnzyz.com",
       "type": 1,
       "api": "https://vnzyz.com/api.php/provide/vod",
@@ -172,55 +88,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c018",
-      "name": "91md麻豆視頻",
-      "type": 1,
-      "api": "http://91md.me/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "",
-      "group": "采集源",
-      "_source": "xiongjian83/TvBox"
-    },
-    {
-      "key": "c019",
-      "name": "91md91麻豆",
-      "type": 1,
-      "api": "https://91md.me/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "",
-      "group": "采集源",
-      "_source": "xiongjian83/TvBox"
-    },
-    {
-      "key": "c020",
-      "name": "91md91麻豆",
-      "type": 1,
-      "api": "https://91md.me/api.php/provide/vod/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "",
-      "group": "采集源",
-      "_source": "xiongjian83/TvBox"
-    },
-    {
-      "key": "c021",
-      "name": "ckzyCK资源",
-      "type": 1,
-      "api": "https://ckzy.me/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "",
-      "group": "采集源",
-      "_source": "xiongjian83/TvBox"
-    },
-    {
-      "key": "c022",
+      "key": "c008",
       "name": "大奶子 | 采集",
       "type": 1,
       "api": "https://apidanaizi.com/api.php/provide/vod",
@@ -232,7 +100,7 @@
       "_source": "cluntop/tvbox"
     },
     {
-      "key": "c023",
+      "key": "c010",
       "name": "奥斯卡 | 采集",
       "type": 1,
       "api": "https://aosikazy.com/api.php/provide/vod/",
@@ -244,7 +112,7 @@
       "_source": "cluntop/tvbox"
     },
     {
-      "key": "c024",
+      "key": "c011",
       "name": "💕老色逼(直连)",
       "type": 1,
       "api": "https://apilsbzy1.com/api.php/provide/vod/?ac=list",
@@ -256,7 +124,7 @@
       "_source": "qist/tvbox"
     },
     {
-      "key": "c025",
+      "key": "c012",
       "name": "★精品下(直连)",
       "type": 1,
       "api": "http://www.jingpinx.com/api.php/provide/vod/?ac=list",
@@ -268,31 +136,19 @@
       "_source": "qist/tvbox"
     },
     {
-      "key": "c026",
-      "name": "🦄lsb资源｜🔞",
+      "key": "c013",
+      "name": "AV-老色逼资源",
       "type": 1,
-      "api": "https://apilsbzy1.com/api.php/provide/vod/",
+      "api": "https://apilsbzy1.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
       "ext": "",
       "group": "采集源",
-      "_source": "cluntop/tvbox"
+      "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c027",
-      "name": "apilj辣椒",
-      "type": 1,
-      "api": "http://apilj.com/api.php/provide/vod/at/json/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "",
-      "group": "采集源",
-      "_source": "xiongjian83/TvBox"
-    },
-    {
-      "key": "c028",
+      "key": "c014",
       "name": "艾旦 | 采集",
       "type": 1,
       "api": "https://www.lovedan.net/api.php/provide/vod/",
@@ -304,7 +160,7 @@
       "_source": "cluntop/tvbox"
     },
     {
-      "key": "c029",
+      "key": "c015",
       "name": "精品 | 采集",
       "type": 1,
       "api": "https://www.jingpinx.com/api.php/provide/vod/",
@@ -316,7 +172,43 @@
       "_source": "cluntop/tvbox"
     },
     {
-      "key": "c030",
+      "key": "c016",
+      "name": "沙鱼 | 采集",
+      "type": 1,
+      "api": "https://shayuapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "",
+      "group": "采集源",
+      "_source": "cluntop/tvbox"
+    },
+    {
+      "key": "c017",
+      "name": "麻豆 | 采集",
+      "type": 1,
+      "api": "https://91md.me/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "",
+      "group": "采集源",
+      "_source": "cluntop/tvbox"
+    },
+    {
+      "key": "c018",
+      "name": "番号 | 采集",
+      "type": 1,
+      "api": "http://fhapi9.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "",
+      "group": "采集源",
+      "_source": "cluntop/tvbox"
+    },
+    {
+      "key": "c019",
       "name": "辣椒 | 采集",
       "type": 1,
       "api": "https://apilj.com/api.php/provide/vod/",
@@ -328,7 +220,7 @@
       "_source": "cluntop/tvbox"
     },
     {
-      "key": "c031",
+      "key": "c020",
       "name": "奶香 | 采集",
       "type": 1,
       "api": "https://naixxzy.com/api.php/provide/vod/",
@@ -340,7 +232,7 @@
       "_source": "cluntop/tvbox"
     },
     {
-      "key": "c032",
+      "key": "c021",
       "name": "鸡坤 | 采集",
       "type": 1,
       "api": "https://jkunzyapi.com/api.php/provide/vod/",
@@ -352,7 +244,31 @@
       "_source": "cluntop/tvbox"
     },
     {
-      "key": "c033",
+      "key": "c022",
+      "name": "玉兔 | 采集",
+      "type": 1,
+      "api": "https://apiyutu.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "",
+      "group": "采集源",
+      "_source": "cluntop/tvbox"
+    },
+    {
+      "key": "c023",
+      "name": "森林 | 采集",
+      "type": 1,
+      "api": "https://slapibf.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "",
+      "group": "采集源",
+      "_source": "cluntop/tvbox"
+    },
+    {
+      "key": "c024",
       "name": "♥森林(直连)",
       "type": 1,
       "api": "https://slapibf.com/api.php/provide/vod/?ac=list",
@@ -364,7 +280,7 @@
       "_source": "qist/tvbox"
     },
     {
-      "key": "c034",
+      "key": "c025",
       "name": "💕越南(直连)",
       "type": 1,
       "api": "https://vnzyz.com/api.php/provide/vod/?ac=list",
@@ -376,7 +292,7 @@
       "_source": "qist/tvbox"
     },
     {
-      "key": "c035",
+      "key": "c026",
       "name": "辣椒(FQ)",
       "type": 1,
       "api": "https://apilj.com/api.php/provide/vod/at/json/?ac=list",
@@ -388,7 +304,7 @@
       "_source": "qist/tvbox"
     },
     {
-      "key": "c036",
+      "key": "c027",
       "name": "黄色资源啊啊",
       "type": 1,
       "api": "https://hsckzy888.com/api.php/provide/vod",
@@ -400,7 +316,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c037",
+      "key": "c028",
       "name": "大地资源网络",
       "type": 1,
       "api": "https://dadiapi.com/api.php/provide/vod",
@@ -412,43 +328,43 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c038",
-      "name": "91md",
+      "key": "c029",
+      "name": "成人06",
       "type": 1,
-      "api": "https://91md.me/api.php/provide/vod/from/mdm3u8/",
+      "api": "http://apilj.com/api.php/provide/vod/at/json/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
       "ext": "",
       "group": "采集源",
-      "_source": "xiongjian83/TvBox"
+      "_source": "qist/tvbox"
     },
     {
-      "key": "c040",
-      "name": "Ck资源",
+      "key": "c030",
+      "name": "91麻豆",
       "type": 1,
-      "api": "https://ckzy.me/api.php/provide/vod/?ac=list",
+      "api": "http://91md.me/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
       "ext": "",
       "group": "采集源",
-      "_source": "dlgt7/TVbox-interface"
+      "_source": "qist/tvbox"
     },
     {
-      "key": "c041",
-      "name": "🚀森林1",
+      "key": "c031",
+      "name": "CK资源",
       "type": 1,
-      "api": "https://slapibf.com/api.php/provide/vod/",
+      "api": "https://ckzy.me/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
       "ext": "",
       "group": "采集源",
-      "_source": "dlgt7/TVbox-interface"
+      "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c043",
+      "key": "c032",
       "name": "性吧资源",
       "type": 1,
       "api": "https://xingba111.com/api.php/provide/vod",
@@ -460,55 +376,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c044",
-      "name": "🚀奶香",
-      "type": 1,
-      "api": "https://naixxzy.com/api.php/provide/vod/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "",
-      "group": "采集源",
-      "_source": "dlgt7/TVbox-interface"
-    },
-    {
-      "key": "c046",
-      "name": "🚀深林",
-      "type": 1,
-      "api": "https://slapibf.com/api.php/provide/vod/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "",
-      "group": "采集源",
-      "_source": "dlgt7/TVbox-interface"
-    },
-    {
-      "key": "c047",
-      "name": "🚀玉兔",
-      "type": 1,
-      "api": "https://apiyutu.com/api.php/provide/vod/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "",
-      "group": "采集源",
-      "_source": "dlgt7/TVbox-interface"
-    },
-    {
-      "key": "c049",
-      "name": "🚀玉兔",
-      "type": 1,
-      "api": "https://apiyutu.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "",
-      "group": "采集源",
-      "_source": "dlgt7/TVbox-interface"
-    },
-    {
-      "key": "c051",
+      "key": "c034",
       "name": "www.heiliaozyapi.com",
       "type": 1,
       "api": "https://www.heiliaozyapi.com/api.php/provide/vod",
@@ -520,7 +388,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c052",
+      "key": "c035",
       "name": "api.1080zyku.com┃采集",
       "type": 1,
       "api": "http://api.1080zyku.com/inc/api.php/provide/vod/",
@@ -532,7 +400,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c053",
+      "key": "c036",
       "name": "caiji.kuaichezy.org",
       "type": 1,
       "api": "https://caiji.kuaichezy.org/api.php/provide/vod",
@@ -544,7 +412,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c054",
+      "key": "c037",
       "name": "红牛资源·hongniuzy2┃采集",
       "type": 1,
       "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
@@ -556,7 +424,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c055",
+      "key": "c038",
       "name": "红牛资源·hongniuzy3┃采集",
       "type": 1,
       "api": "https://www.hongniuzy3.com/api.php/provide/vod/",
@@ -568,7 +436,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c060",
+      "key": "c043",
       "name": "cj.lzcaiji.com┃采集",
       "type": 1,
       "api": "https://cj.lzcaiji.com/api.php/provide/vod/",
@@ -580,7 +448,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c068",
+      "key": "c049",
       "name": "360zyzz.com┃采集",
       "type": 1,
       "api": "https://360zyzz.com/api.php/provide/vod/",
@@ -592,7 +460,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c071",
+      "key": "c051",
       "name": "subocj.com┃采集",
       "type": 1,
       "api": "https://subocj.com/api.php/provide/vod/",
@@ -604,7 +472,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c079",
+      "key": "c054",
       "name": "api.douapi.cc",
       "type": 1,
       "api": "https://api.douapi.cc/api.php/provide/vod",
@@ -616,7 +484,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c084",
+      "key": "c057",
       "name": "bhziyuan.com",
       "type": 1,
       "api": "https://bhziyuan.com/api.php/provide/vod",
@@ -628,7 +496,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c085",
+      "key": "c058",
       "name": "非凡资源·api┃采集",
       "type": 1,
       "api": "https://api.ffzyapi.com/api.php/provide/vod/",
@@ -640,7 +508,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c099",
+      "key": "c060",
       "name": "影视 | 非凡[直连]",
       "type": 1,
       "api": "http://ffzy.tv/api.php/provide/vod/",
@@ -652,7 +520,7 @@
       "_source": "Lightconer/tvbox-ysc-config"
     },
     {
-      "key": "c100",
+      "key": "c061",
       "name": "影视 | 极速[直连]",
       "type": 1,
       "api": "https://jszyapi.com/api.php/provide/vod/?ac=list",
@@ -664,7 +532,7 @@
       "_source": "Lightconer/tvbox-ysc-config"
     },
     {
-      "key": "c101",
+      "key": "c062",
       "name": "影视 | 暴風[直连]",
       "type": 1,
       "api": "https://bfzyapi.com/api.php/provide/vod/?ac=list",
@@ -676,7 +544,7 @@
       "_source": "Lightconer/tvbox-ysc-config"
     },
     {
-      "key": "c105",
+      "key": "c063",
       "name": "影视 • 尤酷[直连]",
       "type": 1,
       "api": "https://api.ukuapi.com/api.php/provide/vod/?ac=list",
@@ -688,7 +556,7 @@
       "_source": "niubihu1/tvbox"
     },
     {
-      "key": "c106",
+      "key": "c064",
       "name": "二月红·🍀┃非凡┃资源",
       "type": 1,
       "api": "http://ffzy5.tv/api.php/provide/vod",
@@ -700,7 +568,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c107",
+      "key": "c065",
       "name": "非凡资源·cj┃采集",
       "type": 1,
       "api": "https://cj.ffzyapi.com/api.php/provide/vod/",
@@ -712,19 +580,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c111",
-      "name": "lbapi9乐播资源",
-      "type": 1,
-      "api": "https://lbapi9.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "",
-      "group": "采集源",
-      "_source": "xiongjian83/TvBox"
-    },
-    {
-      "key": "c118",
+      "key": "c066",
       "name": "souav | 采集",
       "type": 1,
       "api": "https://api.souavzy.vip/api.php/provide/vod/?ac=list",
@@ -736,7 +592,7 @@
       "_source": "cluntop/tvbox"
     },
     {
-      "key": "c119",
+      "key": "c067",
       "name": "wujinapi无尽",
       "type": 1,
       "api": "https://api.wujinapi.cc/api.php/provide/vod",
@@ -748,7 +604,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c120",
+      "key": "c068",
       "name": "iKun资源┃采集",
       "type": 1,
       "api": "https://ikunzyapi.com/api.php/provide/vod/",
@@ -760,7 +616,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c121",
+      "key": "c069",
       "name": "U酷资源88┃采集",
       "type": 1,
       "api": "https://api.ukuapi88.com/api.php/provide/vod/",
@@ -772,7 +628,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c132",
+      "key": "c071",
       "name": "影视 | 电影天堂",
       "type": 1,
       "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
@@ -784,7 +640,7 @@
       "_source": "Lightconer/tvbox-ysc-config"
     },
     {
-      "key": "c138",
+      "key": "c072",
       "name": "360资源┃采集",
       "type": 1,
       "api": "https://360zy.com/api.php/provide/vod/",
@@ -796,7 +652,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c153",
+      "key": "c078",
       "name": "♾️┃无尽┃采集",
       "type": 1,
       "api": "https://api.wujinapi.com/api.php/provide/vod/",
@@ -808,7 +664,19 @@
       "_source": "niubihu1/tvbox"
     },
     {
-      "key": "c155",
+      "key": "c081",
+      "name": "155 | 采集",
+      "type": 1,
+      "api": "https://155api.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "",
+      "group": "采集源",
+      "_source": "cluntop/tvbox"
+    },
+    {
+      "key": "c083",
       "name": "♥155(直连)",
       "type": 1,
       "api": "https://155api.com/api.php/provide/vod/?ac=list",
@@ -820,7 +688,7 @@
       "_source": "qist/tvbox"
     },
     {
-      "key": "c156",
+      "key": "c084",
       "name": "无尽资源·api",
       "type": 1,
       "api": "https://api.wujinapi.me/api.php/provide/vod",
@@ -832,7 +700,31 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c157",
+      "key": "c085",
+      "name": "thzy1.me",
+      "type": 1,
+      "api": "https://thzy1.me/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "",
+      "group": "采集源",
+      "_source": "fenghao0/tvbox"
+    },
+    {
+      "key": "c086",
+      "name": "dxawi·IK",
+      "type": 1,
+      "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "",
+      "group": "采集源",
+      "_source": "fenghao0/tvbox"
+    },
+    {
+      "key": "c087",
       "name": "暴风资源┃采集",
       "type": 1,
       "api": "https://bfzyapi.com/api.php/provide/vod/",
@@ -844,7 +736,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c158",
+      "key": "c088",
       "name": "量子资源┃采集",
       "type": 1,
       "api": "https://cj.lziapi.com/api.php/provide/vod/",
@@ -856,7 +748,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c159",
+      "key": "c089",
       "name": "樱花资源┃采集",
       "type": 1,
       "api": "https://m3u8.apiyhzy.com/api.php/provide/vod/",
@@ -868,7 +760,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c161",
+      "key": "c091",
       "name": "魔都资源┃采集",
       "type": 1,
       "api": "https://www.mdzyapi.com/api.php/provide/vod/",
@@ -880,7 +772,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c162",
+      "key": "c092",
       "name": "光速资源┃采集",
       "type": 1,
       "api": "https://api.guangsuapi.com/api.php/provide/vod/",
@@ -892,7 +784,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c164",
+      "key": "c094",
       "name": "极速资源┃采集",
       "type": 1,
       "api": "https://jszyapi.com/api.php/provide/vod/",
@@ -904,7 +796,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c165",
+      "key": "c095",
       "name": "茅台资源┃采集",
       "type": 1,
       "api": "https://caiji.maotaizy.cc/api.php/provide/vod/",
@@ -916,7 +808,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c166",
+      "key": "c096",
       "name": "虎牙资源┃采集",
       "type": 1,
       "api": "https://www.huyaapi.com/api.php/provide/vod/",
@@ -928,7 +820,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c167",
+      "key": "c097",
       "name": "豪华资源┃采集",
       "type": 1,
       "api": "https://hhzyapi.com/api.php/provide/vod/",
@@ -940,7 +832,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c168",
+      "key": "c098",
       "name": "速博资源┃采集",
       "type": 1,
       "api": "https://subocaiji.com/api.php/provide/vod/",
@@ -952,7 +844,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c169",
+      "key": "c099",
       "name": "U酷资源┃采集",
       "type": 1,
       "api": "https://api.ukuapi.com/api.php/provide/vod/",
@@ -964,7 +856,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c171",
+      "key": "c101",
       "name": "如意资源┃采集",
       "type": 1,
       "api": "https://cj.rycjapi.com/api.php/provide/vod/",
@@ -976,7 +868,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c172",
+      "key": "c102",
       "name": "猫眼资源┃采集",
       "type": 1,
       "api": "https://api.maoyanapi.top/api.php/provide/vod/",
@@ -988,7 +880,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c173",
+      "key": "c103",
       "name": "金鹰点播┃采集",
       "type": 1,
       "api": "https://jinyingzy.com/api.php/provide/vod/",
@@ -1000,7 +892,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c174",
+      "key": "c104",
       "name": "金鹰资源┃采集",
       "type": 1,
       "api": "https://jyzyapi.com/api.php/provide/vod/",
@@ -1012,7 +904,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c178",
+      "key": "c108",
       "name": "天涯影视┃采集",
       "type": 1,
       "api": "https://tyyszyapi.com/api.php/provide/vod/",
@@ -1024,7 +916,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c179",
+      "key": "c109",
       "name": "天涯资源┃采集",
       "type": 1,
       "api": "https://tyyszy.com/api.php/provide/vod/",
@@ -1036,7 +928,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c193",
+      "key": "c121",
       "name": "🐉┃索尼┃高清",
       "type": 1,
       "api": "https://suoniapi.com/api.php/provide/vod/?ac=list",
@@ -1048,7 +940,7 @@
       "_source": "Lightconer/tvbox-ysc-config"
     },
     {
-      "key": "c194",
+      "key": "c122",
       "name": "🕹️淘片┃采集",
       "type": 1,
       "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
@@ -1060,7 +952,7 @@
       "_source": "Lightconer/tvbox-ysc-config"
     },
     {
-      "key": "c195",
+      "key": "c123",
       "name": "🥗┃非凡┃资源",
       "type": 1,
       "api": "http://ffzy1.tv/api.php/provide/vod/",
@@ -1072,7 +964,7 @@
       "_source": "Lightconer/tvbox-ysc-config"
     },
     {
-      "key": "c196",
+      "key": "c124",
       "name": "🥑┃量子┃资源",
       "type": 1,
       "api": "https://lzizy1.com/api.php/provide/vod/",
@@ -1084,7 +976,7 @@
       "_source": "Lightconer/tvbox-ysc-config"
     },
     {
-      "key": "c200",
+      "key": "c128",
       "name": "影视 | 天涯",
       "type": 1,
       "api": "http://tyyszy.com/api.php/provide/vod",
@@ -1096,7 +988,7 @@
       "_source": "Lightconer/tvbox-ysc-config"
     },
     {
-      "key": "c201",
+      "key": "c129",
       "name": "影视 | 建安",
       "type": 1,
       "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
@@ -1108,7 +1000,7 @@
       "_source": "Lightconer/tvbox-ysc-config"
     },
     {
-      "key": "c202",
+      "key": "c130",
       "name": "量子资源(切)",
       "type": 1,
       "api": "http://cj.lziapi.com/api.php/provide/vod/",
@@ -1120,7 +1012,7 @@
       "_source": "Lightconer/tvbox-ysc-config"
     },
     {
-      "key": "c203",
+      "key": "c131",
       "name": "闪电资源(切)",
       "type": 1,
       "api": "http://sdzyapi.com/api.php/provide/vod/",
@@ -1132,7 +1024,7 @@
       "_source": "Lightconer/tvbox-ysc-config"
     },
     {
-      "key": "c204",
+      "key": "c132",
       "name": "新浪资源(切)",
       "type": 1,
       "api": "http://api.xinlangapi.com/xinlangapi.php/provide/vod/",
@@ -1144,7 +1036,7 @@
       "_source": "Lightconer/tvbox-ysc-config"
     },
     {
-      "key": "c207",
+      "key": "c135",
       "name": "🎥┃豪华┃资源",
       "type": 1,
       "api": "https://hhzyapi.com/api.php/provide/vod/?ac=list",
@@ -1156,7 +1048,7 @@
       "_source": "Lightconer/tvbox-ysc-config"
     },
     {
-      "key": "c208",
+      "key": "c136",
       "name": "🎥┃索尼┃资源",
       "type": 1,
       "api": "https://suoniapi.com/api.php/provide/vod/",
@@ -1168,7 +1060,7 @@
       "_source": "Lightconer/tvbox-ysc-config"
     },
     {
-      "key": "c218",
+      "key": "c137",
       "name": "创享 | 采集",
       "type": 1,
       "api": "https://ys.cxkjg.cn/api/provide/vod/",
@@ -1180,7 +1072,7 @@
       "_source": "cluntop/tvbox"
     },
     {
-      "key": "c219",
+      "key": "c138",
       "name": "无尽 | 采集",
       "type": 1,
       "api": "https://api.wujinapi.net/api.php/provide/vod/",
@@ -1192,7 +1084,7 @@
       "_source": "cluntop/tvbox"
     },
     {
-      "key": "c220",
+      "key": "c139",
       "name": "新浪 | 采集",
       "type": 1,
       "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/",
@@ -1204,7 +1096,7 @@
       "_source": "cluntop/tvbox"
     },
     {
-      "key": "c221",
+      "key": "c140",
       "name": "优质 | 采集",
       "type": 1,
       "api": "https://api.yyzy-tv.vip/inc/apijson.php",
@@ -1216,7 +1108,7 @@
       "_source": "cluntop/tvbox"
     },
     {
-      "key": "c224",
+      "key": "c143",
       "name": "❤ikun资源",
       "type": 1,
       "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/at/json",
@@ -1228,7 +1120,7 @@
       "_source": "niubihu1/tvbox"
     },
     {
-      "key": "c225",
+      "key": "c144",
       "name": "金鹰资源(切)",
       "type": 1,
       "api": "http://jinyingzy.com/provide/vod",
@@ -1240,7 +1132,7 @@
       "_source": "niubihu1/tvbox"
     },
     {
-      "key": "c226",
+      "key": "c145",
       "name": "AV | 采集",
       "type": 1,
       "api": "https://api.souavzy.vip/api.php/provide/vod/at/json",
@@ -1252,7 +1144,31 @@
       "_source": "cluntop/tvbox"
     },
     {
-      "key": "c227",
+      "key": "c146",
+      "name": "色猫 | 采集",
+      "type": 1,
+      "api": "https://caiji.semaozy.net/inc/apijson_vod.php",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "",
+      "group": "采集源",
+      "_source": "cluntop/tvbox"
+    },
+    {
+      "key": "c148",
+      "name": "乐播 | 采集",
+      "type": 1,
+      "api": "https://lbapi9.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "",
+      "group": "采集源",
+      "_source": "cluntop/tvbox"
+    },
+    {
+      "key": "c149",
       "name": "滴滴 | 采集",
       "type": 1,
       "api": "https://api.ddapi.cc/api.php/provide/vod/",
@@ -1264,7 +1180,7 @@
       "_source": "cluntop/tvbox"
     },
     {
-      "key": "c228",
+      "key": "c152",
       "name": "火速 | 采集",
       "type": 1,
       "api": "https://api.huosuapi.cc/api.php/provide/vod/",
@@ -1276,7 +1192,7 @@
       "_source": "cluntop/tvbox"
     },
     {
-      "key": "c229",
+      "key": "c153",
       "name": "嘿嘿 | 采集",
       "type": 1,
       "api": "https://api.heiapi.cc/api.php/provide/vod/",
@@ -1288,7 +1204,7 @@
       "_source": "cluntop/tvbox"
     },
     {
-      "key": "c230",
+      "key": "c154",
       "name": "💕乐播(直连)",
       "type": 1,
       "api": "https://lbapi9.com/api.php/provide/vod/?ac=list",
@@ -1300,7 +1216,7 @@
       "_source": "qist/tvbox"
     },
     {
-      "key": "c231",
+      "key": "c155",
       "name": "♥滴滴(直连)",
       "type": 1,
       "api": "https://api.ddapi.cc/api.php/provide/vod/?ac=list",
@@ -1312,7 +1228,7 @@
       "_source": "qist/tvbox"
     },
     {
-      "key": "c232",
+      "key": "c156",
       "name": "★废柴(直连)",
       "type": 1,
       "api": "http://fhapi9.com/api.php/provide/vod/?ac=list",
@@ -1324,31 +1240,19 @@
       "_source": "qist/tvbox"
     },
     {
-      "key": "c233",
-      "name": "🦄桃花资源｜🔞",
+      "key": "c157",
+      "name": "★魔法(直连)",
       "type": 1,
-      "api": "https://thzy1.me/api.php/provide/vod/",
+      "api": "http://madouse.la/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
       "ext": "",
       "group": "采集源",
-      "_source": "cluntop/tvbox"
+      "_source": "qist/tvbox"
     },
     {
-      "key": "c234",
-      "name": "🦄国产资源｜🔞",
-      "type": 1,
-      "api": "https://fqzy.me//api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "",
-      "group": "采集源",
-      "_source": "cluntop/tvbox"
-    },
-    {
-      "key": "c235",
+      "key": "c158",
       "name": "索尼-闪电资源",
       "type": 1,
       "api": "https://xsd.sdzyapi.com/api.php/provide/vod",
@@ -1360,7 +1264,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c236",
+      "key": "c159",
       "name": "爱奇艺┃采集",
       "type": 1,
       "api": "https://iqiyizyapi.com/api.php/provide/vod/",
@@ -1372,7 +1276,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c239",
+      "key": "c162",
       "name": "🌪️暴风影音",
       "type": 1,
       "api": "https://app.bfzyapi.com/api.php/provide/vod/",
@@ -1384,7 +1288,7 @@
       "_source": "Lightconer/tvbox-ysc-config"
     },
     {
-      "key": "c240",
+      "key": "c163",
       "name": "🎏百度┃采集",
       "type": 1,
       "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
@@ -1396,7 +1300,7 @@
       "_source": "Lightconer/tvbox-ysc-config"
     },
     {
-      "key": "c242",
+      "key": "c165",
       "name": "️天堂┃采集",
       "type": 1,
       "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/m3u8/",
@@ -1408,7 +1312,7 @@
       "_source": "Lightconer/tvbox-ysc-config"
     },
     {
-      "key": "c246",
+      "key": "c166",
       "name": "非凡┃影视",
       "type": 1,
       "api": "http://cj.ffzyapi.com/api.php/provide/vod",
@@ -1420,7 +1324,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c247",
+      "key": "c167",
       "name": "🐯虎牙采集",
       "type": 1,
       "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
@@ -1432,7 +1336,7 @@
       "_source": "Lightconer/tvbox-ysc-config"
     },
     {
-      "key": "c250",
+      "key": "c168",
       "name": "❤新浪资源",
       "type": 1,
       "api": "https://api.xinlangapi.com/xinlangapi.php/provide//vod/",
@@ -1444,7 +1348,7 @@
       "_source": "niubihu1/tvbox"
     },
     {
-      "key": "c251",
+      "key": "c169",
       "name": "❤优质资源",
       "type": 1,
       "api": "https://api.1080zyku.com/inc/api_mac10.php?ac=list",
@@ -1456,31 +1360,7 @@
       "_source": "niubihu1/tvbox"
     },
     {
-      "key": "c288",
-      "name": "🌀皇冠快播",
-      "type": 1,
-      "api": "https://hong.hgyx.vip/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "",
-      "group": "采集源",
-      "_source": "mcp2016/TVBox"
-    },
-    {
-      "key": "c291",
-      "name": "光速｜采集",
-      "type": 1,
-      "api": "http://api.guangsuapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "",
-      "group": "采集源",
-      "_source": "mcp2016/TVBox"
-    },
-    {
-      "key": "c293",
+      "key": "c170",
       "name": "索尼┃资源",
       "type": 1,
       "api": "https://suoniapi.com/api.php/provide/vod/from/snm3u8/",
@@ -1492,7 +1372,7 @@
       "_source": "cluntop/tvbox"
     },
     {
-      "key": "c295",
+      "key": "c171",
       "name": "如意资源",
       "type": 1,
       "api": "https://cj.rycjapi.com/api.php/provide/vod/?ac=list",
@@ -1504,7 +1384,7 @@
       "_source": "niubihu1/tvbox"
     },
     {
-      "key": "c296",
+      "key": "c172",
       "name": "魔都资源",
       "type": 1,
       "api": "https://www.mdzyapi.com/api.php/provide/vod/?ac=list",
@@ -1516,7 +1396,7 @@
       "_source": "niubihu1/tvbox"
     },
     {
-      "key": "c297",
+      "key": "c173",
       "name": "速博资源",
       "type": 1,
       "api": "https://subocaiji.com/api.php/provide/vod/?ac=list",
@@ -1528,7 +1408,7 @@
       "_source": "niubihu1/tvbox"
     },
     {
-      "key": "c298",
+      "key": "c174",
       "name": "西瓜资源",
       "type": 1,
       "api": "https://xiguazy.tv/api.php/provide/vod/",
@@ -1540,7 +1420,7 @@
       "_source": "niubihu1/tvbox"
     },
     {
-      "key": "c299",
+      "key": "c175",
       "name": "大众影视",
       "type": 1,
       "api": "https://cdn.dzzyapi.com/api.php/provide/vod/",
@@ -1552,7 +1432,7 @@
       "_source": "niubihu1/tvbox"
     },
     {
-      "key": "c300",
+      "key": "c176",
       "name": "最大资源",
       "type": 1,
       "api": "https://api.zuidapi.com/api.php/provide/vod/?ac=list",
@@ -1564,19 +1444,7 @@
       "_source": "niubihu1/tvbox"
     },
     {
-      "key": "c301",
-      "name": "🚀155",
-      "type": 1,
-      "api": "https://155api.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "",
-      "group": "采集源",
-      "_source": "dlgt7/TVbox-interface"
-    },
-    {
-      "key": "c328",
+      "key": "c180",
       "name": "百度资源",
       "type": 1,
       "api": "https://api.apibdzy.com/api.php/provide/vod",
@@ -1588,7 +1456,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c329",
+      "key": "c181",
       "name": "最大点播",
       "type": 1,
       "api": "https://zuidazy.me/api.php/provide/vod",
@@ -1600,7 +1468,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c330",
+      "key": "c182",
       "name": "魔都动漫",
       "type": 1,
       "api": "https://caiji.moduapi.cc/api.php/provide/vod",
@@ -1612,7 +1480,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c331",
+      "key": "c183",
       "name": "丫丫资源",
       "type": 1,
       "api": "https://cj.yayazy.net/api.php/provide/vod",
@@ -1624,7 +1492,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c332",
+      "key": "c184",
       "name": "最大资源",
       "type": 1,
       "api": "https://api.zuidapi.com/api.php/provide/vod",
@@ -1636,7 +1504,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c333",
+      "key": "c185",
       "name": "闪电资源",
       "type": 1,
       "api": "https://sdzyapi.com/api.php/provide/vod",
@@ -1648,7 +1516,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c334",
+      "key": "c186",
       "name": "牛牛点播",
       "type": 1,
       "api": "https://api.niuniuzy.me/api.php/provide/vod",
@@ -1660,31 +1528,7 @@
       "_source": "fenghao0/tvbox"
     },
     {
-      "key": "c335",
-      "name": "🚀精东",
-      "type": 1,
-      "api": "http://chujia.cc/api.php/provide/vod/from/m3u8/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "",
-      "group": "采集源",
-      "_source": "dlgt7/TVbox-interface"
-    },
-    {
-      "key": "c339",
-      "name": "🚀色猫",
-      "type": 1,
-      "api": "https://caiji.semaozy.net/inc/apijson_vod.php/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "",
-      "group": "采集源",
-      "_source": "dlgt7/TVbox-interface"
-    },
-    {
-      "key": "c342",
+      "key": "c187",
       "name": "非凡2",
       "type": 1,
       "api": "https://ffzy.tv/api.php/provide/vod/",
@@ -1694,18 +1538,6 @@
       "ext": "",
       "group": "采集源",
       "_source": "qist/tvbox"
-    },
-    {
-      "key": "c352",
-      "name": "IK",
-      "type": 1,
-      "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "",
-      "group": "采集源",
-      "_source": "mcp2016/TVBox"
     }
   ],
   "lives": [],
